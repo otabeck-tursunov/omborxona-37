@@ -124,3 +124,5 @@ if DEBUG:
 else:
     STATIC_ROOT = BASE_DIR / 'static'
 
+LOGIN_URL = '/login/'
+AUTH_USER_MODEL = 'users.User'
